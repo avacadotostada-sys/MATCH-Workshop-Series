@@ -1,0 +1,27 @@
+{
+  "version": "3.98.34263.0",
+  "course_id": "5Wue6pLAYWY",
+  "title": "Getting Started with R",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Getting Started with R"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5tGEOxFhEzP",
+      "title": "Getting Started with R",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 583
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": "3.98.34263.0",
+  "course_id": "5wdQp0SE3Ti",
+  "title": "MATCH Webinar Series - M2L4",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Module x Lesson 4 Slides"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6AuCpDwM3sV",
+      "title": "Generative AI for Biomedical Decisions",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5ZKVxRjVil0",
+      "title": "Pitfalls and Considerations",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "64DNULeAWzq",
+      "title": "Common Pitfalls and Considerations ",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6eKLFVrcamV",
+      "title": "Common Pitfalls and Considerations Cont. ",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "6iRMMv5KqfU",
+      "title": "Common Pitfalls and Considerations Cont.",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5VcB2Lg3Z7T",
+      "title": "In summary",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "5dVLxwr5nkP",
+      "title": "End of Presentation",
+      "scene_index": "1.7"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 634
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}
